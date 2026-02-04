@@ -61,6 +61,9 @@ Pessoas participantes:
 - Igor Dammous
 - Infoslack
 - Leo Medeiros
+- Lucas Abreu
+- Taisa
+- Julia
 - Mateus Dantas
 - Tales
 - Téo Calvo
